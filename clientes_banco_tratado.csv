@@ -1,0 +1,10 @@
+userid,nome,cpf,idade,sexo,cidade,estado,tipo_conta,saldo,renda_mensal,score_credito,data_abertura_conta,ativo,categoria_cliente,inadimplente
+1,Ana Silva,12345678901,29,F,Recife,PE,Conta Corrente,3520.75,4200.0,720,2021-05-12,Sim,Padrão,False
+2,Bruno Santos,23456789012,41,M,São Paulo,SP,Conta Corrente,12850.4,9500.0,810,2019-08-20,Sim,Premium,False
+3,Camila Rocha,34567890123,35,F,Belo Horizonte,MG,Conta Poupança,9870.0,5200.0,760,2020-02-15,Sim,Padrão,False
+4,Diego Pereira,45678901234,23,M,Fortaleza,CE,Conta Corrente,450.9,2100.0,610,2023-01-10,Sim,Básico,False
+5,Eliane Costa,56789012345,52,F,Salvador,BA,Conta Poupança,30500.1,8700.0,840,2015-11-03,Sim,Premium,False
+7,Gabriela Lima,78901234567,27,F,Natal,RN,Conta Corrente,2200.0,3400.0,700,2021-09-14,Sim,Padrão,False
+8,Henrique Nunes,89012345678,46,M,Porto Alegre,RS,Conta Investimento,75200.5,12000.0,880,2018-03-19,Sim,Premium,False
+9,Isabela Martins,90123456789,34,F,Goiânia,GO,Conta Corrente,6150.3,5600.0,770,2020-12-01,Sim,Padrão,False
+10,João Ribeiro,1234567890,39,M,Maceió,AL,Conta Poupança,8900.0,4900.0,740,2017-07-25,Sim,Padrão,False

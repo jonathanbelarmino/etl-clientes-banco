@@ -1,0 +1,11 @@
+userid,nome,cpf,idade,sexo,cidade,estado,tipo_conta,saldo,renda_mensal,score_credito,data_abertura_conta,ativo
+1,Ana Silva,12345678901,29,F,Recife,PE,Conta Corrente,3520.75,4200.00,720,2021-05-12,Sim
+2,Bruno Santos,23456789012,41,M,São Paulo,SP,Conta Corrente,12850.40,9500.00,810,2019-08-20,Sim
+3,Camila Rocha,34567890123,35,F,Belo Horizonte,MG,Conta Poupança,9870.00,5200.00,760,2020-02-15,Sim
+4,Diego Pereira,45678901234,23,M,Fortaleza,CE,Conta Corrente,450.90,2100.00,610,2023-01-10,Sim
+5,Eliane Costa,56789012345,52,F,Salvador,BA,Conta Poupança,30500.10,8700.00,840,2015-11-03,Sim
+6,Felipe Almeida,67890123456,31,M,Curitiba,PR,Conta Corrente,-350.75,3800.00,590,2022-06-28,Não
+7,Gabriela Lima,78901234567,27,F,Natal,RN,Conta Corrente,2200.00,3400.00,700,2021-09-14,Sim
+8,Henrique Nunes,89012345678,46,M,Porto Alegre,RS,Conta Investimento,75200.50,12000.00,880,2018-03-19,Sim
+9,Isabela Martins,90123456789,34,F,Goiânia,GO,Conta Corrente,6150.30,5600.00,770,2020-12-01,Sim
+10,João Ribeiro,01234567890,39,M,Maceió,AL,Conta Poupança,8900.00,4900.00,740,2017-07-25,Sim
